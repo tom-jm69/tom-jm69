@@ -2,10 +2,6 @@
 <h4 align="center">DevOps Engineer · Linux · Automation · Reverse Engineering</h4>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/tom-m%C3%BCller-211914219/" target="_blank" rel="noreferrer">LinkedIn</a>
-</p>
-
-<p align="center">
   <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="36" height="36"/></a>
   <a href="https://www.terraform.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" alt="terraform" width="36" height="36"/></a>
   <a href="https://www.ansible.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/ansible/ansible-icon.svg" alt="ansible" width="36" height="36"/></a>
@@ -27,13 +23,13 @@ DevOps engineer by day: infrastructure as code, CI/CD and monitoring on Linux. O
 
 ### What I work with
 
-| Area | Tech |
-|---|---|
-| **Infrastructure & Automation** | Terraform, Ansible, Packer, Docker, GitLab CI/CD |
-| **Monitoring** | Checkmk, Prometheus, Grafana, Loki, Icinga2 |
-| **Languages** | Python (asyncio, FastAPI, Pydantic), Bash |
-| **Linux** | Ubuntu, AlmaLinux, RHEL, Arch |
-| **Tinkering** | Reverse engineering APIs and protocols, CLI/TUI tooling |
+| Area                            | Tech                                                    |
+| ------------------------------- | ------------------------------------------------------- |
+| **Infrastructure & Automation** | Terraform, Ansible, Packer, Docker, GitLab CI/CD        |
+| **Monitoring**                  | Checkmk, Prometheus, Grafana, Loki, Icinga2             |
+| **Languages**                   | Python (asyncio, FastAPI, Pydantic), Bash               |
+| **Linux**                       | Ubuntu, AlmaLinux, RHEL, Arch                           |
+| **Tinkering**                   | Reverse engineering APIs and protocols, CLI/TUI tooling |
 
 ---
 
